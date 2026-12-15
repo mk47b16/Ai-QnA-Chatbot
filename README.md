@@ -37,5 +37,3 @@ An AI-powered chatbot built using **Python, LangChain, Google Gemini and Streaml
 6. Run the application:
    `streamlit run apps/1_qna_bot.py`
 
-## Author
-Your Name
